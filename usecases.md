@@ -42,14 +42,14 @@
 `Answer answer2 = createAnswer(question.getId(), "3");`
 `Answer answer3 = createAnswer(question.getId(), "4", true);`
 
-// Начало прохождения теста
-startTest(user.getId(), test.getId());
+`// Начало прохождения теста`
+`startTest(user.getId(), test.getId());`
 
-// Ответ на вопрос теста
-answerQuestion(user.getId(), question.getId(), answer3.getId());
+`// Ответ на вопрос теста`
+`answerQuestion(user.getId(), question.getId(), answer3.getId());`
 
-// Завершение теста и получение результата
-Result result = finishTest(user.getId(), test.getId());
+`// Завершение теста и получение результата`
+`Result result = finishTest(user.getId(), test.getId());`
 
-// Получение результатов тестирования
-List<Result> results = getResults(user.getId());
+`// Получение результатов тестирования`
+`List<Result> results = getResults(user.getId());`
